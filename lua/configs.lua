@@ -48,6 +48,10 @@ vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
 vim.api.nvim_set_hl(0, "NormalNC", { bg = "none" })    -- For non-current windows
 vim.api.nvim_set_hl(0, "NormalFloat", { bg = "none" }) -- For floating windows
 vim.api.nvim_set_hl(0, "FloatBorder", { bg = "none" }) -- For floating window borders
+vim.api.nvim_set_hl(0, "SignColumn", { bg = "none" })
+vim.api.nvim_set_hl(0, "LineNr", { bg = "none" })
+vim.api.nvim_set_hl(0, "CursorLineNr", { bg = "none" })
+vim.api.nvim_set_hl(0, "FoldColumn", { bg = "none" })
 
 require('vim._core.ui2').enable({})
 
